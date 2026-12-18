@@ -1,0 +1,59 @@
+dashboard/public/data/runs.json
+  h_9d70721610208a 1-284
+dashboard/vite.config.ts
+  h_9d70721610208a 1-34
+dashboard/src/vite-env.d.ts
+  h_9d70721610208a 1-11
+dashboard/src/aggregate.ts
+  h_9d70721610208a 1-217
+dashboard/.env.example
+  h_9d70721610208a 1-5
+dashboard/package.json
+  h_9d70721610208a 1-25
+dashboard/src/styles.css
+  h_9d70721610208a 1-782
+dashboard/src/Chart.tsx
+  h_9d70721610208a 1-325
+.github/workflows/dashboard-pages.yml
+  h_9d70721610208a 1-85
+dashboard/src/prefs.tsx
+  h_9d70721610208a 1-174
+dashboard/tsconfig.json
+  h_9d70721610208a 1-17
+dashboard/src/data.ts
+  h_9d70721610208a 1-136
+dashboard/src/ui.tsx
+  h_9d70721610208a 1-16
+dashboard/index.html
+  h_9d70721610208a 1-32
+dashboard/src/main.tsx
+  h_9d70721610208a 1-15
+dashboard/scripts/test-aggregate.mjs
+  h_9d70721610208a 1-50
+dashboard/src/App.tsx
+  h_9d70721610208a 1-39
+dashboard/.gitignore
+  h_9d70721610208a 1-5
+  h_9d70721610208a 6
+dashboard/supabase/schema.sql
+  h_9d70721610208a 1-116
+dashboard/src/Dashboard.tsx
+  h_9d70721610208a 1-411
+dashboard/src/motion.ts
+  h_9d70721610208a 1-43
+dashboard/README.md
+  h_9d70721610208a 1-36
+dashboard/package-lock.json
+  h_9d70721610208a 1-1326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b2347f060e11ef0df7f74badc6823f6affa38ac9",
+  "prompts": {},
+  "humans": {
+    "h_9d70721610208a": {
+      "author": "CormickKneey <Cormick1080@gmail.com>"
+    }
+  }
+}
