@@ -1,0 +1,34 @@
+dashboard/src/aggregate.ts
+  s_db815d11b2c020::t_745083f5b26978 197-200,208-209
+dashboard/README.md
+  s_db815d11b2c020::t_29a521bee2b875 16-18
+dashboard/src/Dashboard.tsx
+  s_db815d11b2c020::t_8194180c551022 149,157-158,167-168
+dashboard/scripts/test-aggregate.mjs
+  s_db815d11b2c020::t_9808ba304c5a80 50-75
+.github/workflows/dashboard-pages.yml
+  s_db815d11b2c020::t_7a56a752ed6ff8 56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d88d94424b2102c6e82f8237c3f4928e780bed7f",
+  "prompts": {},
+  "sessions": {
+    "s_db815d11b2c020": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "bf45d684-f07f-439c-93bf-eceb32910192",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "CormickKneey <Cormick1080@gmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_29a521bee2b875": 3,
+    "t_745083f5b26978": 3,
+    "t_7a56a752ed6ff8": 3,
+    "t_8194180c551022": 3,
+    "t_9808ba304c5a80": 3
+  }
+}
