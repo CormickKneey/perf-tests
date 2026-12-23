@@ -1,0 +1,46 @@
+pkg/filebench/filebench.go
+  s_db815d11b2c020::t_d93506a4e1055d 91,99
+cmd/dfbench/cmd/dfget_bench.go
+  s_db815d11b2c020::t_f1896d4f3dd84b 65,104-110
+pkg/dfgetbench/stats.go
+  s_db815d11b2c020::t_7613d40702cdba 38-40,72,123-134
+pkg/util/report.go
+  s_db815d11b2c020::t_e798eeba3b6c32 144-145
+  s_db815d11b2c020::t_f6acd117d52efc 131,138-143
+tools/dfget-bench/README.md
+  s_db815d11b2c020::t_d7f0949376015f 107,144,151,155-184
+pkg/filebench/stats_test.go
+  s_db815d11b2c020::t_81b529036a8b30 20-22,39-43,60-74
+cmd/dfbench/cmd/file_bench.go
+  s_db815d11b2c020::t_5728ac4bc70336 65,113-119
+pkg/util/json_report_test.go
+  s_db815d11b2c020::t_a15a5313ba42a4 1-92
+pkg/filebench/stats.go
+  s_db815d11b2c020::t_2305756c1d05b6 38-40,69,119-130
+tools/file-bench/README.md
+  s_db815d11b2c020::t_3f1f8e9fe25b66 86,121,131-158
+pkg/dfgetbench/dfgetbench.go
+  s_db815d11b2c020::t_2516c27ddf1373 108,116
+pkg/config/config.go
+  s_db815d11b2c020::t_073c0312b6668f 120-122,205-207
+pkg/util/json_report.go
+  s_db815d11b2c020::t_6f1e23a4ee6120 1-158
+pkg/dfgetbench/stats_test.go
+  s_db815d11b2c020::t_cece966e18fe8b 20-22,39-43,61-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "29f9202d26cc9ca4e7338f9254acec7ff2d29ce5",
+  "prompts": {},
+  "sessions": {
+    "s_db815d11b2c020": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "bf45d684-f07f-439c-93bf-eceb32910192",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "CormickKneey <Cormick1080@gmail.com>"
+    }
+  }
+}
